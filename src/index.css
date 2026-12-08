@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+* {
+  transition-duration: 250ms;
+}
+
+body {
+  font-family: sans-serif
+}
